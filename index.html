@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практичне завдання: HTML, CSS, JS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Навігаційна панель -->
+    <nav class="navbar">
+        <div class="logo-container">
+            <span class="logo">WebMaster</span>
+            <!-- Спливаюче вікно про автора -->
+            <div class="author-info">
+                <p><strong>ФОТО НЕ БУДЕ</strong></p>
+                <p><strong>Калабалик Володимир</strong><br>Група 208</p>
+            </div>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#task1">1. Конвертер пам'яті</a></li>
+            <li><a href="#task2">2. Аналізатор тексту</a></li>
+            <li><a href="#task3">3. Квадратне рівняння</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- Завдання 1: Конвертер величин -->
+        <section id="task1" class="task-section">
+            <h2>Завдання 1: Конвертер цифрової пам'яті</h2>
+            <div class="condition">
+                <strong>Умова:</strong> Перевести одні величини об'єму інформації у інші за вибором (байти, кілобайти, мегабайти, гігабайти, терабайти).
+            </div>
+            <div class="instruction">
+                <strong>Інструкція:</strong> Введіть числове значення, виберіть одиницю виміру введеного значення та одиницю, в яку потрібно перевести. Натисніть "Конвертувати".
+            </div>
+            
+            <div class="task-form">
+                <input type="number" id="data-input" placeholder="Введіть значення" min="0">
+                <select id="data-from">
+                    <option value="0">Байти (B)</option>
+                    <option value="1">Кілобайти (KB)</option>
+                    <option value="2">Мегабайти (MB)</option>
+                    <option value="3">Гігабайти (GB)</option>
+                    <option value="4">Терабайти (TB)</option>
+                </select>
+                <span> ➔ </span>
+                <select id="data-to">
+                    <option value="0">Байти (B)</option>
+                    <option value="1">Кілобайти (KB)</option>
+                    <option value="2">Мегабайти (MB)</option>
+                    <option value="3">Гігабайти (GB)</option>
+                    <option value="4">Терабайти (TB)</option>
+                </select>
+                <button class="btn-run" id="btn-task1">Конвертувати</button>
+                <div class="result-box" id="result-task1">Результат з'явиться тут...</div>
+            </div>
+        </section>
+
+        <hr>
+
+        <!-- Завдання 2: Аналізатор тексту -->
+        <section id="task2" class="task-section">
+            <h2>Завдання 2: Аналізатор тексту</h2>
+            <div class="condition">
+                <strong>Умова:</strong> Отримати від користувача текст і вивести його довжину, кількість голосних літер та сам текст у зворотному порядку.
+            </div>
+            <div class="instruction">
+                <strong>Інструкція:</strong> Введіть будь-який текст у поле нижче та натисніть кнопку "Аналізувати", щоб побачити статистику.
+            </div>
+            
+            <div class="task-form">
+                <textarea id="text-input" rows="4" placeholder="Введіть текст сюди..."></textarea>
+                <button class="btn-run" id="btn-task2">Аналізувати</button>
+                <div class="result-box" id="result-task2">Результат з'явиться тут...</div>
+            </div>
+        </section>
+
+        <hr>
+
+        <!-- Завдання 3: Квадратне рівняння -->
+        <section id="task3" class="task-section">
+            <h2>Завдання 3: Квадратне рівняння</h2>
+            <div class="condition">
+                <strong>Умова:</strong> Знайти корені квадратного рівняння виду ax² + bx + c = 0.
+            </div>
+            <div class="instruction">
+                <strong>Інструкція:</strong> Введіть коефіцієнти a, b та c. Коефіцієнт 'a' не може дорівнювати нулю.
+            </div>
+            
+            <div class="task-form">
+                <div class="math-equation">
+                    <input type="number" id="coeff-a" placeholder="a"> x² + 
+                    <input type="number" id="coeff-b" placeholder="b"> x + 
+                    <input type="number" id="coeff-c" placeholder="c"> = 0
+                </div>
+                <button class="btn-run" id="btn-task3">Обчислити</button>
+                <div class="result-box" id="result-task3">Результат з'явиться тут...</div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Підключення окремих файлів скриптів -->
+    <script src="task1.js"></script>
+    <script src="task2.js"></script>
+    <script src="task3.js"></script>
+</body>
+</html>
